@@ -56,7 +56,7 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>49.00 GBP</g:price>
-<g:sale_price>41.65 GBP</g:sale_price>
+<g:sale_price>45.32 GBP</g:sale_price>
 <g:product_type>Afternoon Tea in London and the UK</g:product_type>
 <g:custom_label_0>BV</g:custom_label_0>
 <g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
@@ -360,17 +360,17 @@
 <g:activity_sub_categories>Blackpool Tours &amp; Tickets</g:activity_sub_categories>
 </item>
 <item>
-<g:id>7da07ad3-14c4-43ac-8b93-73b509219000</g:id>
+<g:id>GFC</g:id>
 <g:title>The Gruffalo &amp; Friends Clubhouse Tickets</g:title>
 <g:description>Visit The Gruffalo and Friends Clubhouse, an experience adapted from some of the UK's bestselling and most loved children's stories.</g:description>
 <g:link>https://www.goldentours.com/blackpool-tours-tickets/the-gruffalo-amp-friends-clubhouse-blackpool</g:link>
-<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/7da07ad3-14c4-43ac-8b93-73b509219000.jpg</g:image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/7da07ad3-14c4-43ac-8b93-73b509219000_2.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/7da07ad3-14c4-43ac-8b93-73b509219000_3.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/7da07ad3-14c4-43ac-8b93-73b509219000_4.jpg</g:additional_image_link>
+<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/GFC.jpg</g:image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/GFC_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/GFC_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/GFC_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>5.50 GBP</g:price>
+<g:price>0.00 GBP</g:price>
 <g:product_type>Blackpool Tours &amp; Tickets</g:product_type>
 <g:custom_label_0>GFC</g:custom_label_0>
 <g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
@@ -799,13 +799,11 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>45.00 GBP</g:price>
-<g:sale_price>40.50 GBP</g:sale_price>
 <g:product_type>Christmas Lights Tours</g:product_type>
 <g:custom_label_0>208SE</g:custom_label_0>
 <g:custom_label_2>Christmas Lights Tours</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Christmas Lights Tours</g:activity_sub_categories>
-<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>cf5d3cec-2592-45df-a10a-bd0719a84c59</g:id>
@@ -1394,14 +1392,12 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>34.00 GBP</g:price>
-<g:sale_price>30.60 GBP</g:sale_price>
 <g:product_type>Festive Period - Christmas 2026</g:product_type>
 <g:custom_label_0>CLM</g:custom_label_0>
 <g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
 <g:custom_label_2>Festive Period - Christmas 2026</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Festive Period - Christmas 2026</g:activity_sub_categories>
-<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>8d8c293e-1155-44c1-a7bf-d8545a94fb69</g:id>
@@ -2130,7 +2126,7 @@
 </item>
 <item>
 <g:id>706bbfa4-3157-4bc9-99dd-5c933e241add</g:id>
-<g:title>Timewalk Exhibition</g:title>
+<g:title>Timewalk Immersive Experience Museum</g:title>
 <g:description>Discover Timewalk, an immersive journey through humanity's history, exploring ancient civilisations like Göbeklitepe, Babylon, and Egypt. Experience the adventure!</g:description>
 <g:link>https://www.goldentours.com/immersive-experiences/timewalk-exhibition</g:link>
 <g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/706bbfa4-3157-4bc9-99dd-5c933e241add.jpg</g:image_link>
@@ -3414,7 +3410,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/2125b084-6341-47e7-9a15-c3e8c242b6ca_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>30.00 GBP</g:price>
+<g:price>40.00 GBP</g:price>
 <g:product_type>London &amp; UK Food Tours</g:product_type>
 <g:custom_label_0>GOGB</g:custom_label_0>
 <g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
@@ -3544,14 +3540,12 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>30.00 GBP</g:price>
-<g:sale_price>25.50 GBP</g:sale_price>
 <g:product_type>London Hop-On Hop-Off Bus Tours</g:product_type>
 <g:custom_label_0>208CL</g:custom_label_0>
 <g:custom_label_1>Approx.75-90 minutes</g:custom_label_1>
 <g:custom_label_2>London Hop-On Hop-Off Bus Tours</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>London Hop-On Hop-Off Bus Tours</g:activity_sub_categories>
-<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>a19c6c89-9334-4909-a99a-85cb0e225b82</g:id>
@@ -5456,7 +5450,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/12b99278-00fa-4d24-9039-0d0295bf0fea_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>19.00 GBP</g:price>
+<g:price>12.00 GBP</g:price>
 <g:product_type>Out of London Attractions</g:product_type>
 <g:custom_label_0>SLLB</g:custom_label_0>
 <g:custom_label_1>Approx. 2 hours</g:custom_label_1>
@@ -6741,17 +6735,17 @@
 <g:activity_sub_categories>Visit Scotland</g:activity_sub_categories>
 </item>
 <item>
-<g:id>fa702599-64e7-442a-851f-0358b3b0884d</g:id>
+<g:id>WANDW</g:id>
 <g:title>The Scotch Whisky Experience Edinburgh</g:title>
 <g:description>The Scottish Whisky Experience is the best way to learn about whisky. Take tour in Edinburgh and you’ll also take part in a whisky tasting.</g:description>
 <g:link>https://www.goldentours.com/visit-scotland/scottish-whisky-experience-edinburgh</g:link>
-<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/fa702599-64e7-442a-851f-0358b3b0884d.jpg</g:image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/fa702599-64e7-442a-851f-0358b3b0884d_2.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/fa702599-64e7-442a-851f-0358b3b0884d_3.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/fa702599-64e7-442a-851f-0358b3b0884d_4.jpg</g:additional_image_link>
+<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/WANDW.jpg</g:image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/WANDW_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/WANDW_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/WANDW_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>39.75 GBP</g:price>
+<g:price>0.00 GBP</g:price>
 <g:product_type>Visit Scotland</g:product_type>
 <g:custom_label_0>WANDW</g:custom_label_0>
 <g:custom_label_1>Approx. 50-75 minutes</g:custom_label_1>
