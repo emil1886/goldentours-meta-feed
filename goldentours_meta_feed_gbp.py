@@ -94,7 +94,11 @@ HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,"
               "image/avif,image/webp,*/*;q=0.8",
     "Accept-Language": "en-GB,en;q=0.9",
-    "Accept-Encoding": "gzip, deflate, br",
+    # NB: do NOT advertise "br" (Brotli) here. requests/urllib3 only auto-decode
+    # gzip/deflate unless the optional `brotli` package is installed; if the server
+    # then replies Content-Encoding: br, r.text is compressed garbage and parsing
+    # silently finds 0 links. Let requests set Accept-Encoding to what it can
+    # actually decode by omitting the header.
     "Upgrade-Insecure-Requests": "1",
     "Sec-Fetch-Dest": "document",
     "Sec-Fetch-Mode": "navigate",
