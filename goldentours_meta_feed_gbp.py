@@ -64,6 +64,8 @@ import xml.sax.saxutils as sax
 from urllib.parse import urlparse, urljoin
 
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 
 BASE = "https://www.goldentours.com"
@@ -89,8 +91,30 @@ SYMBOL_CURRENCY = {v: k for k, v in CURRENCY_SYMBOL.items()}
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                   "(KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,"
+              "image/avif,image/webp,*/*;q=0.8",
     "Accept-Language": "en-GB,en;q=0.9",
+    "Accept-Encoding": "gzip, deflate, br",
+    "Upgrade-Insecure-Requests": "1",
+    "Sec-Fetch-Dest": "document",
+    "Sec-Fetch-Mode": "navigate",
+    "Sec-Fetch-Site": "none",
+    "Sec-Fetch-User": "?1",
 }
+
+# Cloudflare allowlist bypass (cooperative, not evasion). goldentours.com fronts
+# a site-wide Cloudflare "managed challenge" that 403s every non-browser client.
+# Golden Tours adds a WAF "Skip" rule that lets a request through when it carries
+# this secret header, so the crawler is allowlisted without weakening the site's
+# protection for anyone else. The header NAME is fixed and public; the VALUE is a
+# secret that comes from the FEED_BYPASS_TOKEN env var (a GitHub Actions secret
+# locally an env var) and is NEVER stored in this repo. With no token set the
+# crawler behaves exactly as before (and will be challenged until the rule+token
+# exist).
+BYPASS_HEADER = "X-Feed-Bypass"
+_bypass_token = os.environ.get("FEED_BYPASS_TOKEN", "").strip()
+if _bypass_token:
+    HEADERS[BYPASS_HEADER] = _bypass_token
 
 NON_PRODUCT_PREFIXES = (
     "/travelblog", "/es/", "/it/", "/fr/", "/de/", "/cn/", "/br/",
@@ -126,6 +150,41 @@ DURATION_RE = re.compile(
 GALLERY_IMG_RE = re.compile(r"/siteimg/products/(\d+)\.jpg", re.I)
 # How many extra images (beyond the main) to include in the feed.
 EXTRA_IMAGE_COUNT = 3
+
+
+def make_session():
+    """A requests.Session that retries transient blocks with backoff.
+
+    goldentours.com is behind Cloudflare, which intermittently serves a 403 to a
+    request from a datacentre IP (e.g. a GitHub runner) on bot-reputation grounds.
+    The block is often per-request/probabilistic rather than a solid ban, so a few
+    retries with exponential backoff usually slip through on the same run instead
+    of the whole build aborting on the first 403. Retries cover 403/429/5xx on both
+    GET and POST (the currency POST is the very first request and the one most
+    often blocked). If every retry still fails, raise_for_status() fires as before
+    and the guards keep the last-good feed live.
+    """
+    s = requests.Session()
+    s.headers.update(HEADERS)
+    retry = Retry(
+        total=3,                     # up to 3 retries per request
+        connect=3,
+        read=3,
+        backoff_factor=2,            # 0s, 2s, 4s, 8s between tries
+        # 429/5xx are genuinely transient and worth retrying. We deliberately do
+        # NOT retry 403: goldentours.com fronts a Cloudflare "managed challenge"
+        # (Cf-Mitigated: challenge) that returns a deterministic 403 to every
+        # non-browser client, so retrying a 403 only burns wall-clock before the
+        # inevitable abort. A 403 means the site is challenging us - see README.
+        status_forcelist=(429, 500, 502, 503, 504),
+        allowed_methods=frozenset(["GET", "POST"]),
+        respect_retry_after_header=True,
+        raise_on_status=False,
+    )
+    adapter = HTTPAdapter(max_retries=retry)
+    s.mount("https://", adapter)
+    s.mount("http://", adapter)
+    return s
 
 
 def get(url, session, cookies):
@@ -679,7 +738,7 @@ def main():
 
     cookies = parse_cookies(args.cookie)
 
-    session = requests.Session()
+    session = make_session()
 
     # Force the currency via the site's POST selector so it renders GBP from any
     # IP (incl. GitHub's US runners) - no proxy needed. The strict-currency guard

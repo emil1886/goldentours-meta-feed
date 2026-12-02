@@ -45,6 +45,12 @@ jobs:
         run: pip install requests beautifulsoup4 lxml pillow
 
       - name: Build feed (GBP via POST currency selector, strict guards) into ./docs
+        env:
+          # Secret header value that Golden Tours' Cloudflare "Skip" rule matches
+          # to let the crawler through the site's managed challenge. Stored as a
+          # GitHub Actions secret, never in the repo. If unset, the crawler is
+          # challenged and the build aborts (guards keep the last-good feed live).
+          FEED_BYPASS_TOKEN: ${{ secrets.FEED_BYPASS_TOKEN }}
         run: |
           python goldentours_meta_feed_gbp.py \
             --currency GBP \
