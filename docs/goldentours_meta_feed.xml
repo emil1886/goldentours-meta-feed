@@ -1363,6 +1363,24 @@
 <g:activity_sub_categories>Festive Period - Christmas 2026</g:activity_sub_categories>
 </item>
 <item>
+<g:id>01a16356-67fc-7fc5-b7a2-ada60123d40c</g:id>
+<g:title>Santa’s Voice Message</g:title>
+<g:description>Create a personalised message from Santa in just under 30 seconds! Includes mention of your child's name, Christmas wishes, and more!</g:description>
+<g:link>https://www.goldentours.com/festive-period-christmas/santas-voice-message</g:link>
+<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a16356-67fc-7fc5-b7a2-ada60123d40c.jpg</g:image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a16356-67fc-7fc5-b7a2-ada60123d40c_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a16356-67fc-7fc5-b7a2-ada60123d40c_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a16356-67fc-7fc5-b7a2-ada60123d40c_4.jpg</g:additional_image_link>
+<g:availability>in stock</g:availability>
+<g:brand>Golden Tours</g:brand>
+<g:price>4.99 GBP</g:price>
+<g:product_type>Festive Period - Christmas 2026</g:product_type>
+<g:custom_label_0>SVM</g:custom_label_0>
+<g:custom_label_2>Festive Period - Christmas 2026</g:custom_label_2>
+<g:activity_category>Tour</g:activity_category>
+<g:activity_sub_categories>Festive Period - Christmas 2026</g:activity_sub_categories>
+</item>
+<item>
 <g:id>01a08b7b-3d61-7bfb-8763-418c0e815bc2</g:id>
 <g:title>Singalong Christmas Lights Tour with Festive Hot Chocolate</g:title>
 <g:description>Enjoy a singalong Christmas lights tour in London! See the stunning lights on an open-top bus and enjoy a festive hot chocolate!</g:description>
@@ -2099,7 +2117,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/3627f681-dbbd-497b-8691-2764b855353e_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>7.50 GBP</g:price>
+<g:price>22.75 GBP</g:price>
 <g:product_type>Immersive Experiences in London &amp; the UK</g:product_type>
 <g:custom_label_0>RHSGW</g:custom_label_0>
 <g:custom_label_2>Immersive Experiences in London &amp; the UK</g:custom_label_2>
@@ -4797,24 +4815,6 @@
 <g:activity_sub_categories>Luxury Tours</g:activity_sub_categories>
 </item>
 <item>
-<g:id>e4e7f798-6132-457b-8dfe-4ae332ed5582</g:id>
-<g:title>LEGOLAND® Discovery Centre Manchester Tickets</g:title>
-<g:description>Explore your imagination as you enjoy the Legoland Discovery Centre in Manchester – the perfect day out for all members of the family!</g:description>
-<g:link>https://www.goldentours.com/manchester-tours-tickets/legoland-discovery-centre-manchester</g:link>
-<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/e4e7f798-6132-457b-8dfe-4ae332ed5582.jpg</g:image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/e4e7f798-6132-457b-8dfe-4ae332ed5582_2.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/e4e7f798-6132-457b-8dfe-4ae332ed5582_3.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/e4e7f798-6132-457b-8dfe-4ae332ed5582_4.jpg</g:additional_image_link>
-<g:availability>in stock</g:availability>
-<g:brand>Golden Tours</g:brand>
-<g:price>14.00 GBP</g:price>
-<g:product_type>Manchester Tours &amp; Tickets</g:product_type>
-<g:custom_label_0>LLM</g:custom_label_0>
-<g:custom_label_2>Manchester Tours &amp; Tickets</g:custom_label_2>
-<g:activity_category>Tour</g:activity_category>
-<g:activity_sub_categories>Manchester Tours &amp; Tickets</g:activity_sub_categories>
-</item>
-<item>
 <g:id>b3ef220c-d124-4fc0-97f1-d3616d1c5b2f</g:id>
 <g:title>RHS Garden Bridgewater Tickets</g:title>
 <g:description>Experience a stunning 156-acre garden, visit RHS Bridgewater in Salford and enjoy a day of seeing stunning, world-class plants.</g:description>
@@ -5067,7 +5067,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a0f25f-d412-7bed-9d44-ab804235a9ea_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>369.55 GBP</g:price>
+<g:price>389.00 GBP</g:price>
 <g:product_type>New Year's Eve Cruises</g:product_type>
 <g:custom_label_0>NYED8</g:custom_label_0>
 <g:custom_label_2>New Year's Eve Cruises</g:custom_label_2>
@@ -5084,7 +5084,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/1ada654a-1c6d-487c-99d9-8fb3ee2d0b7b_3.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>499.00 GBP</g:price>
+<g:price>449.00 GBP</g:price>
 <g:product_type>New Year's Eve Cruises</g:product_type>
 <g:custom_label_0>NYE5</g:custom_label_0>
 <g:custom_label_2>New Year's Eve Cruises</g:custom_label_2>
@@ -6977,24 +6977,6 @@
 <g:product_type>Warwick and Birmingham Tours</g:product_type>
 <g:custom_label_0>KCEG</g:custom_label_0>
 <g:custom_label_1>Approx. 2-3 hours</g:custom_label_1>
-<g:custom_label_2>Warwick and Birmingham Tours</g:custom_label_2>
-<g:activity_category>Tour</g:activity_category>
-<g:activity_sub_categories>Warwick and Birmingham Tours</g:activity_sub_categories>
-</item>
-<item>
-<g:id>381196f5-5694-4c80-838f-c1a88644e55f</g:id>
-<g:title>Legoland® Discovery Centre Birmingham</g:title>
-<g:description>Enjoy the rides, playground and workshop at the Legoland Discovery Centre. It’s a great experience for all the family.</g:description>
-<g:link>https://www.goldentours.com/warwick-castle-tours/legoland-discovery-centre-birmingham</g:link>
-<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/381196f5-5694-4c80-838f-c1a88644e55f.jpg</g:image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/381196f5-5694-4c80-838f-c1a88644e55f_2.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/381196f5-5694-4c80-838f-c1a88644e55f_3.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/381196f5-5694-4c80-838f-c1a88644e55f_4.jpg</g:additional_image_link>
-<g:availability>in stock</g:availability>
-<g:brand>Golden Tours</g:brand>
-<g:price>19.00 GBP</g:price>
-<g:product_type>Warwick and Birmingham Tours</g:product_type>
-<g:custom_label_0>LLB</g:custom_label_0>
 <g:custom_label_2>Warwick and Birmingham Tours</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Warwick and Birmingham Tours</g:activity_sub_categories>
