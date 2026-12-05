@@ -331,7 +331,7 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>69.00 GBP</g:price>
-<g:sale_price>58.65 GBP</g:sale_price>
+<g:sale_price>34.50 GBP</g:sale_price>
 <g:product_type>Bath Sightseeing Tours</g:product_type>
 <g:custom_label_0>60</g:custom_label_0>
 <g:custom_label_1>Approx. 9.5 hours</g:custom_label_1>
@@ -360,17 +360,17 @@
 <g:activity_sub_categories>Blackpool Tours &amp; Tickets</g:activity_sub_categories>
 </item>
 <item>
-<g:id>GFC</g:id>
+<g:id>7da07ad3-14c4-43ac-8b93-73b509219000</g:id>
 <g:title>The Gruffalo &amp; Friends Clubhouse Tickets</g:title>
 <g:description>Visit The Gruffalo and Friends Clubhouse, an experience adapted from some of the UK's bestselling and most loved children's stories.</g:description>
 <g:link>https://www.goldentours.com/blackpool-tours-tickets/the-gruffalo-amp-friends-clubhouse-blackpool</g:link>
-<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/GFC.jpg</g:image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/GFC_2.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/GFC_3.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/GFC_4.jpg</g:additional_image_link>
+<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/7da07ad3-14c4-43ac-8b93-73b509219000.jpg</g:image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/7da07ad3-14c4-43ac-8b93-73b509219000_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/7da07ad3-14c4-43ac-8b93-73b509219000_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/7da07ad3-14c4-43ac-8b93-73b509219000_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>0.00 GBP</g:price>
+<g:price>5.50 GBP</g:price>
 <g:product_type>Blackpool Tours &amp; Tickets</g:product_type>
 <g:custom_label_0>GFC</g:custom_label_0>
 <g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
@@ -443,7 +443,6 @@
 <g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/b35b64dc-5b94-41a0-8b8d-57479717a256.jpg</g:image_link>
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/b35b64dc-5b94-41a0-8b8d-57479717a256_2.jpg</g:additional_image_link>
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/b35b64dc-5b94-41a0-8b8d-57479717a256_3.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/b35b64dc-5b94-41a0-8b8d-57479717a256_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>89.00 GBP</g:price>
@@ -707,12 +706,14 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>128.00 GBP</g:price>
+<g:sale_price>115.20 GBP</g:sale_price>
 <g:product_type>Christmas Eve in London</g:product_type>
 <g:custom_label_0>41</g:custom_label_0>
 <g:custom_label_1>Approx. 8 hours</g:custom_label_1>
 <g:custom_label_2>Christmas Eve in London</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Christmas Eve in London</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>03ce85c9-1485-40f9-a4a9-ea6c7d8629c3</g:id>
@@ -741,6 +742,7 @@
 <g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/ea24f2b3-ab29-4029-814b-278116f81b5f.jpg</g:image_link>
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/ea24f2b3-ab29-4029-814b-278116f81b5f_2.jpg</g:additional_image_link>
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/ea24f2b3-ab29-4029-814b-278116f81b5f_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/ea24f2b3-ab29-4029-814b-278116f81b5f_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>104.00 GBP</g:price>
@@ -762,7 +764,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a1eec3-765d-7e58-b4ca-4513b18384b5_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>49.50 GBP</g:price>
+<g:price>51.50 GBP</g:price>
 <g:product_type>Christmas Lights Tours</g:product_type>
 <g:custom_label_0>208CL</g:custom_label_0>
 <g:custom_label_2>Christmas Lights Tours</g:custom_label_2>
@@ -795,10 +797,9 @@
 <g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a0d22b-b029-7a57-bd2a-acaa465504e4.jpg</g:image_link>
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a0d22b-b029-7a57-bd2a-acaa465504e4_2.jpg</g:additional_image_link>
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a0d22b-b029-7a57-bd2a-acaa465504e4_3.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a0d22b-b029-7a57-bd2a-acaa465504e4_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>45.00 GBP</g:price>
+<g:price>47.00 GBP</g:price>
 <g:product_type>Christmas Lights Tours</g:product_type>
 <g:custom_label_0>208SE</g:custom_label_0>
 <g:custom_label_2>Christmas Lights Tours</g:custom_label_2>
@@ -970,7 +971,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/851dcb74-7719-414a-a9b0-8524e1fe3fc5_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>165.00 GBP</g:price>
+<g:price>270.00 GBP</g:price>
 <g:product_type>Tours &amp; Day Trips from London</g:product_type>
 <g:custom_label_0>DAT</g:custom_label_0>
 <g:custom_label_1>Approx. 9 hours</g:custom_label_1>
@@ -1009,7 +1010,7 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>99.00 GBP</g:price>
-<g:sale_price>84.15 GBP</g:sale_price>
+<g:sale_price>49.50 GBP</g:sale_price>
 <g:product_type>Tours &amp; Day Trips from London</g:product_type>
 <g:custom_label_0>63</g:custom_label_0>
 <g:custom_label_1>Approx. 9.5 hours</g:custom_label_1>
@@ -1030,7 +1031,7 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>99.00 GBP</g:price>
-<g:sale_price>84.15 GBP</g:sale_price>
+<g:sale_price>49.50 GBP</g:sale_price>
 <g:product_type>Tours &amp; Day Trips from London</g:product_type>
 <g:custom_label_0>64</g:custom_label_0>
 <g:custom_label_1>Approx. 9 hours</g:custom_label_1>
@@ -1134,7 +1135,7 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>69.00 GBP</g:price>
-<g:sale_price>58.65 GBP</g:sale_price>
+<g:sale_price>34.50 GBP</g:sale_price>
 <g:product_type>Tours &amp; Day Trips from London</g:product_type>
 <g:custom_label_0>61</g:custom_label_0>
 <g:custom_label_1>Approx. 9 hours</g:custom_label_1>
@@ -1228,7 +1229,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/40afb06a-55fc-4755-b3c7-0cf2b75d36f6_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>30.00 GBP</g:price>
+<g:price>36.00 GBP</g:price>
 <g:product_type>Festive Period - Christmas 2026</g:product_type>
 <g:custom_label_0>CBP</g:custom_label_0>
 <g:custom_label_2>Festive Period - Christmas 2026</g:custom_label_2>
@@ -1261,6 +1262,7 @@
 <g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/ede64cb1-0939-4bc6-84b9-81ea3ae2d590.jpg</g:image_link>
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/ede64cb1-0939-4bc6-84b9-81ea3ae2d590_2.jpg</g:additional_image_link>
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/ede64cb1-0939-4bc6-84b9-81ea3ae2d590_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/ede64cb1-0939-4bc6-84b9-81ea3ae2d590_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>179.10 GBP</g:price>
@@ -1652,7 +1654,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/fac55af2-ff35-467f-b015-dab3639ee981_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>8.00 GBP</g:price>
+<g:price>16.00 GBP</g:price>
 <g:product_type>Fun things to do in London and the UK</g:product_type>
 <g:custom_label_0>AGPE</g:custom_label_0>
 <g:custom_label_1>Approx. 3 hours</g:custom_label_1>
@@ -2170,7 +2172,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/c0c8fa9d-35e0-4b85-ba21-89ab0cca7dde_3.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>26.00 GBP</g:price>
+<g:price>29.50 GBP</g:price>
 <g:product_type>Immersive Experiences in London &amp; the UK</g:product_type>
 <g:custom_label_0>TM</g:custom_label_0>
 <g:custom_label_1>Approx. 60-90 minutes</g:custom_label_1>
@@ -2717,7 +2719,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/274551f3-ffad-47f1-8b40-91dce52ce029_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>27.50 GBP</g:price>
+<g:price>29.50 GBP</g:price>
 <g:product_type>London Attraction Tickets</g:product_type>
 <g:custom_label_0>FAL</g:custom_label_0>
 <g:custom_label_1>Approx. 2 hours</g:custom_label_1>
@@ -2773,7 +2775,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/41ec3a68-30f7-449f-a8fc-1b77b308c227_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>14.50 GBP</g:price>
+<g:price>15.50 GBP</g:price>
 <g:product_type>London Attraction Tickets</g:product_type>
 <g:custom_label_0>HDH</g:custom_label_0>
 <g:custom_label_2>London Attraction Tickets</g:custom_label_2>
@@ -2883,7 +2885,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/3afcae1c-8758-4b9b-b381-4b14c77e2380_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>27.70 GBP</g:price>
+<g:price>31.80 GBP</g:price>
 <g:product_type>London Attraction Tickets</g:product_type>
 <g:custom_label_0>LZ</g:custom_label_0>
 <g:custom_label_1>Approx. 3-5 hours</g:custom_label_1>
@@ -2958,7 +2960,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/a9def76c-94e7-41aa-9ced-db8264ca3606_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>15.20 GBP</g:price>
+<g:price>17.20 GBP</g:price>
 <g:product_type>London Attraction Tickets</g:product_type>
 <g:custom_label_0>RHSW</g:custom_label_0>
 <g:custom_label_1>Approx. 4-6 hours</g:custom_label_1>
@@ -3147,7 +3149,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/66b90810-9263-473f-a62b-8ae34de7ac68_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>34.00 GBP</g:price>
+<g:price>45.00 GBP</g:price>
 <g:product_type>London Attraction Tickets</g:product_type>
 <g:custom_label_0>PBE</g:custom_label_0>
 <g:custom_label_1>Approx. 70 minutes</g:custom_label_1>
@@ -3240,7 +3242,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a16838-f8f8-766e-8844-e9d69748570d_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>28.00 GBP</g:price>
+<g:price>31.50 GBP</g:price>
 <g:product_type>London Attraction Tickets</g:product_type>
 <g:custom_label_0>ACWTT</g:custom_label_0>
 <g:custom_label_2>London Attraction Tickets</g:custom_label_2>
@@ -3332,7 +3334,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/99d9abd2-0baf-42e2-9924-2dd1cd7ea5ff_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>29.00 GBP</g:price>
+<g:price>30.00 GBP</g:price>
 <g:product_type>London by Night</g:product_type>
 <g:custom_label_0>208</g:custom_label_0>
 <g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
@@ -3428,7 +3430,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/2125b084-6341-47e7-9a15-c3e8c242b6ca_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>40.00 GBP</g:price>
+<g:price>50.00 GBP</g:price>
 <g:product_type>London &amp; UK Food Tours</g:product_type>
 <g:custom_label_0>GOGB</g:custom_label_0>
 <g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
@@ -3540,7 +3542,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a21276-9686-768a-a8af-2fe0227a2424_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>46.00 GBP</g:price>
+<g:price>48.00 GBP</g:price>
 <g:product_type>London Hop-On Hop-Off Bus Tours</g:product_type>
 <g:custom_label_0>208CLWT</g:custom_label_0>
 <g:custom_label_2>London Hop-On Hop-Off Bus Tours</g:custom_label_2>
@@ -3557,7 +3559,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/d2134c7b-2d1e-4fad-84a5-3735cb35f737_3.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>30.00 GBP</g:price>
+<g:price>32.00 GBP</g:price>
 <g:product_type>London Hop-On Hop-Off Bus Tours</g:product_type>
 <g:custom_label_0>208CL</g:custom_label_0>
 <g:custom_label_1>Approx.75-90 minutes</g:custom_label_1>
@@ -4071,7 +4073,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/90132529-ca6e-4b17-bbbc-3bf2ea71a1aa_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>133.00 GBP</g:price>
+<g:price>166.00 GBP</g:price>
 <g:product_type>London to Paris Day Tours By Train</g:product_type>
 <g:custom_label_0>DPE</g:custom_label_0>
 <g:custom_label_1>1 day</g:custom_label_1>
@@ -4825,7 +4827,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/b3ef220c-d124-4fc0-97f1-d3616d1c5b2f_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>13.60 GBP</g:price>
+<g:price>15.70 GBP</g:price>
 <g:product_type>Manchester Tours &amp; Tickets</g:product_type>
 <g:custom_label_0>RHSB</g:custom_label_0>
 <g:custom_label_1>Approx. 3-4 hours</g:custom_label_1>
@@ -5084,7 +5086,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/1ada654a-1c6d-487c-99d9-8fb3ee2d0b7b_3.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>449.00 GBP</g:price>
+<g:price>539.00 GBP</g:price>
 <g:product_type>New Year's Eve Cruises</g:product_type>
 <g:custom_label_0>NYE5</g:custom_label_0>
 <g:custom_label_2>New Year's Eve Cruises</g:custom_label_2>
@@ -5301,7 +5303,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/889dc6a5-f358-4ed1-ade0-2fdc7b73c06c_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>12.00 GBP</g:price>
+<g:price>26.00 GBP</g:price>
 <g:product_type>Out of London Attractions</g:product_type>
 <g:custom_label_0>CADW</g:custom_label_0>
 <g:custom_label_1>Approx. 2 hours</g:custom_label_1>
@@ -5395,7 +5397,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/3bf1bb00-824b-4686-9480-2f0feb89cf70_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>13.60 GBP</g:price>
+<g:price>15.70 GBP</g:price>
 <g:product_type>Out of London Attractions</g:product_type>
 <g:custom_label_0>RHSHH</g:custom_label_0>
 <g:custom_label_1>Approx. 3-4 hours</g:custom_label_1>
@@ -5600,7 +5602,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/257edac4-a965-4014-b2c1-d8618da12368_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>16.50 GBP</g:price>
+<g:price>25.00 GBP</g:price>
 <g:product_type>Out of London Attractions</g:product_type>
 <g:custom_label_0>WTTI</g:custom_label_0>
 <g:custom_label_1>Approx. 2-3 hours</g:custom_label_1>
@@ -5619,7 +5621,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/90f0c59a-1320-4f26-a133-dbe67ae7adf4_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>27.70 GBP</g:price>
+<g:price>29.00 GBP</g:price>
 <g:product_type>Out of London Attractions</g:product_type>
 <g:custom_label_0>WWAP</g:custom_label_0>
 <g:custom_label_1>Approx. 5-6 hours</g:custom_label_1>
@@ -5696,7 +5698,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/3cf4ef85-8c25-406a-8aa8-133853b43f2f_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>54.00 GBP</g:price>
+<g:price>59.00 GBP</g:price>
 <g:product_type>Oxford Tours From London</g:product_type>
 <g:custom_label_0>OXPA</g:custom_label_0>
 <g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
@@ -6329,7 +6331,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/30e7833a-9292-4549-baf1-4a37ffd830a3_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>13.60 GBP</g:price>
+<g:price>15.70 GBP</g:price>
 <g:product_type>Torquay</g:product_type>
 <g:custom_label_0>RHSGR</g:custom_label_0>
 <g:custom_label_1>Approx. 3-4 hours</g:custom_label_1>
@@ -7065,7 +7067,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/818858a2-9be2-4c7b-ab1b-ace3c66a61c8_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>13.50 GBP</g:price>
+<g:price>14.00 GBP</g:price>
 <g:product_type>Windsor Castle Tours</g:product_type>
 <g:custom_label_0>FBW</g:custom_label_0>
 <g:custom_label_1>Approx. 40 minutes</g:custom_label_1>
@@ -7199,7 +7201,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/6d6cc287-117a-4d38-807d-36c26a710936_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>13.60 GBP</g:price>
+<g:price>15.70 GBP</g:price>
 <g:product_type>York Tours and Attractions</g:product_type>
 <g:custom_label_0>RHSHC</g:custom_label_0>
 <g:custom_label_1>Approx. 3-4 hours</g:custom_label_1>
