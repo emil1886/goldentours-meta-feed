@@ -201,8 +201,8 @@
 </item>
 <item>
 <g:id>e91ce1da-3cb3-4de3-85f1-419ae6a97c28</g:id>
-<g:title>Valentines Romantic Night Tour in London</g:title>
-<g:description>London is for lovers this Valentine’s Day. The Love Bus is an evening sightseeing tour with added amour, designed for you and that special someone!</g:description>
+<g:title>Valentine's Chocolate Lovers Afternoon Tea Bus Tour</g:title>
+<g:description>London is for lovers this Valentine’s Day. This chocolate themed bus is a sightseeing tour with added amour, designed for you and that special someone!</g:description>
 <g:link>https://www.goldentours.com/afternoon-tea-in-london/valentines-afternoon-tea-tour-in-london</g:link>
 <g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/e91ce1da-3cb3-4de3-85f1-419ae6a97c28.jpg</g:image_link>
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/e91ce1da-3cb3-4de3-85f1-419ae6a97c28_2.jpg</g:additional_image_link>
@@ -799,11 +799,13 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>45.00 GBP</g:price>
+<g:sale_price>40.50 GBP</g:sale_price>
 <g:product_type>Christmas Lights Tours</g:product_type>
 <g:custom_label_0>208SE</g:custom_label_0>
 <g:custom_label_2>Christmas Lights Tours</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Christmas Lights Tours</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>cf5d3cec-2592-45df-a10a-bd0719a84c59</g:id>
@@ -1413,12 +1415,14 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>34.00 GBP</g:price>
+<g:sale_price>30.60 GBP</g:sale_price>
 <g:product_type>Festive Period - Christmas 2026</g:product_type>
 <g:custom_label_0>CLM</g:custom_label_0>
 <g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
 <g:custom_label_2>Festive Period - Christmas 2026</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Festive Period - Christmas 2026</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>8d8c293e-1155-44c1-a7bf-d8545a94fb69</g:id>
@@ -1640,25 +1644,6 @@
 <g:price>32.45 GBP</g:price>
 <g:product_type>Fun things to do in London and the UK</g:product_type>
 <g:custom_label_0>AO2</g:custom_label_0>
-<g:custom_label_2>Fun things to do in London and the UK</g:custom_label_2>
-<g:activity_category>Tour</g:activity_category>
-<g:activity_sub_categories>Fun things to do in London and the UK</g:activity_sub_categories>
-</item>
-<item>
-<g:id>fac55af2-ff35-467f-b015-dab3639ee981</g:id>
-<g:title>Ballie Ballerson Adult Ballpit Experience London</g:title>
-<g:description>Enjoy a night out at a unique cocktail bar with a ball pit fit for adults! Experience a night out at Ballie Ballerson London now!</g:description>
-<g:link>https://www.goldentours.com/fun-things-to-do-in-london/adult-glowing-ball-pit-experience</g:link>
-<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/fac55af2-ff35-467f-b015-dab3639ee981.jpg</g:image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/fac55af2-ff35-467f-b015-dab3639ee981_2.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/fac55af2-ff35-467f-b015-dab3639ee981_3.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/fac55af2-ff35-467f-b015-dab3639ee981_4.jpg</g:additional_image_link>
-<g:availability>in stock</g:availability>
-<g:brand>Golden Tours</g:brand>
-<g:price>8.00 GBP</g:price>
-<g:product_type>Fun things to do in London and the UK</g:product_type>
-<g:custom_label_0>AGPE</g:custom_label_0>
-<g:custom_label_1>Approx. 3 hours</g:custom_label_1>
 <g:custom_label_2>Fun things to do in London and the UK</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Fun things to do in London and the UK</g:activity_sub_categories>
@@ -4529,6 +4514,25 @@
 <g:activity_sub_categories>Walking Tours</g:activity_sub_categories>
 </item>
 <item>
+<g:id>4efaff55-5689-410a-8ff3-70283ea8d0ab</g:id>
+<g:title>Silent Disco London Walking Tours</g:title>
+<g:description>Dance, sing and discover London on a silent disco walking tour! Explore London's streets on a musical, fun-filled experience!</g:description>
+<g:link>https://www.goldentours.com/london-walking-tours/silent-disco-london-walking-tours</g:link>
+<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/4efaff55-5689-410a-8ff3-70283ea8d0ab.jpg</g:image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/4efaff55-5689-410a-8ff3-70283ea8d0ab_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/4efaff55-5689-410a-8ff3-70283ea8d0ab_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/4efaff55-5689-410a-8ff3-70283ea8d0ab_4.jpg</g:additional_image_link>
+<g:availability>in stock</g:availability>
+<g:brand>Golden Tours</g:brand>
+<g:price>38.50 GBP</g:price>
+<g:product_type>Walking Tours</g:product_type>
+<g:custom_label_0>SDW</g:custom_label_0>
+<g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
+<g:custom_label_2>Walking Tours</g:custom_label_2>
+<g:activity_category>Tour</g:activity_category>
+<g:activity_sub_categories>Walking Tours</g:activity_sub_categories>
+</item>
+<item>
 <g:id>d3cd145c-87c4-4fa1-8acb-b44499555c36</g:id>
 <g:title>Beatles Walking Tours in London</g:title>
 <g:description>Experience the Beatles Walking Tour of London and see important places related to the band’s history in London.</g:description>
@@ -5159,7 +5163,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/84412361-3d55-4bd4-b52f-a660da12e6d1_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>284.05 GBP</g:price>
+<g:price>299.00 GBP</g:price>
 <g:product_type>New Year's Eve in London</g:product_type>
 <g:custom_label_0>NYED16</g:custom_label_0>
 <g:custom_label_2>New Year's Eve in London</g:custom_label_2>
