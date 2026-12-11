@@ -210,7 +210,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/e91ce1da-3cb3-4de3-85f1-419ae6a97c28_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>52.00 GBP</g:price>
+<g:price>49.00 GBP</g:price>
 <g:product_type>Afternoon Tea in London and the UK</g:product_type>
 <g:custom_label_0>BVV</g:custom_label_0>
 <g:custom_label_2>Afternoon Tea in London and the UK</g:custom_label_2>
@@ -763,7 +763,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a1eec3-765d-7e58-b4ca-4513b18384b5_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>49.50 GBP</g:price>
+<g:price>51.50 GBP</g:price>
 <g:product_type>Christmas Lights Tours</g:product_type>
 <g:custom_label_0>208CL</g:custom_label_0>
 <g:custom_label_2>Christmas Lights Tours</g:custom_label_2>
@@ -798,8 +798,8 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a0d22b-b029-7a57-bd2a-acaa465504e4_3.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>45.00 GBP</g:price>
-<g:sale_price>40.50 GBP</g:sale_price>
+<g:price>47.00 GBP</g:price>
+<g:sale_price>42.30 GBP</g:sale_price>
 <g:product_type>Christmas Lights Tours</g:product_type>
 <g:custom_label_0>208SE</g:custom_label_0>
 <g:custom_label_2>Christmas Lights Tours</g:custom_label_2>
@@ -1230,7 +1230,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/40afb06a-55fc-4755-b3c7-0cf2b75d36f6_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>30.00 GBP</g:price>
+<g:price>36.00 GBP</g:price>
 <g:product_type>Festive Period - Christmas 2026</g:product_type>
 <g:custom_label_0>CBP</g:custom_label_0>
 <g:custom_label_2>Festive Period - Christmas 2026</g:custom_label_2>
@@ -2195,10 +2195,10 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/ac362a45-c219-4731-aef2-423d8715b770_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>30.00 GBP</g:price>
+<g:price>35.00 GBP</g:price>
 <g:product_type>Ireland Tours and Tickets</g:product_type>
 <g:custom_label_0>GOTGT</g:custom_label_0>
-<g:custom_label_1>Approx. 9.5 hours</g:custom_label_1>
+<g:custom_label_1>Approx. 9 ¼ hours</g:custom_label_1>
 <g:custom_label_2>Ireland Tours and Tickets</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Ireland Tours and Tickets</g:activity_sub_categories>
@@ -3338,7 +3338,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/99d9abd2-0baf-42e2-9924-2dd1cd7ea5ff_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>29.00 GBP</g:price>
+<g:price>30.00 GBP</g:price>
 <g:product_type>London by Night</g:product_type>
 <g:custom_label_0>208</g:custom_label_0>
 <g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
@@ -3546,7 +3546,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a21276-9686-768a-a8af-2fe0227a2424_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>46.00 GBP</g:price>
+<g:price>48.00 GBP</g:price>
 <g:product_type>London Hop-On Hop-Off Bus Tours</g:product_type>
 <g:custom_label_0>208CLWT</g:custom_label_0>
 <g:custom_label_2>London Hop-On Hop-Off Bus Tours</g:custom_label_2>
@@ -3564,12 +3564,14 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>25.00 GBP</g:price>
+<g:sale_price>22.00 GBP</g:sale_price>
 <g:product_type>London Hop-On Hop-Off Bus Tours</g:product_type>
 <g:custom_label_0>208CL</g:custom_label_0>
 <g:custom_label_1>Approx.75-90 minutes</g:custom_label_1>
 <g:custom_label_2>London Hop-On Hop-Off Bus Tours</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>London Hop-On Hop-Off Bus Tours</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>a19c6c89-9334-4909-a99a-85cb0e225b82</g:id>
