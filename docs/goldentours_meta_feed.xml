@@ -771,24 +771,6 @@
 <g:activity_sub_categories>Christmas Lights Tours</g:activity_sub_categories>
 </item>
 <item>
-<g:id>4d3279af-649f-4f95-9b70-70b63db443ec</g:id>
-<g:title>Private Guided London Christmas Lights Tour</g:title>
-<g:description>Enjoy a private tour of London’s Christmas lights! Ride in a luxury vehicle and see festive displays at both Oxford Circus and Regent Street!</g:description>
-<g:link>https://www.goldentours.com/christmas-lights-tours/private-guided-london-christmas-lights-tour</g:link>
-<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/4d3279af-649f-4f95-9b70-70b63db443ec.jpg</g:image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/4d3279af-649f-4f95-9b70-70b63db443ec_2.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/4d3279af-649f-4f95-9b70-70b63db443ec_3.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/4d3279af-649f-4f95-9b70-70b63db443ec_4.jpg</g:additional_image_link>
-<g:availability>in stock</g:availability>
-<g:brand>Golden Tours</g:brand>
-<g:price>699.00 GBP</g:price>
-<g:product_type>Christmas Lights Tours</g:product_type>
-<g:custom_label_0>PGCL</g:custom_label_0>
-<g:custom_label_2>Christmas Lights Tours</g:custom_label_2>
-<g:activity_category>Tour</g:activity_category>
-<g:activity_sub_categories>Christmas Lights Tours</g:activity_sub_categories>
-</item>
-<item>
 <g:id>01a0d22b-b029-7a57-bd2a-acaa465504e4</g:id>
 <g:title>Santa's Magical Express London Christmas Lights Bus Tour</g:title>
 <g:description>Enjoy a trip on a London bus tour to see the city's stunning Christmas lights, while getting to meet Santa and his Elf!</g:description>
@@ -1529,7 +1511,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/019ff4e1-79ce-74d7-b828-991ef5939f81_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>50.00 GBP</g:price>
+<g:price>60.00 GBP</g:price>
 <g:product_type>English Premier League Tickets and Tours</g:product_type>
 <g:custom_label_0>FCCM</g:custom_label_0>
 <g:custom_label_2>English Premier League Tickets and Tours</g:custom_label_2>
@@ -3434,7 +3416,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/2125b084-6341-47e7-9a15-c3e8c242b6ca_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>50.00 GBP</g:price>
+<g:price>40.00 GBP</g:price>
 <g:product_type>London &amp; UK Food Tours</g:product_type>
 <g:custom_label_0>GOGB</g:custom_label_0>
 <g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
@@ -3703,25 +3685,6 @@
 <g:product_type>London Sightseeing Tours</g:product_type>
 <g:custom_label_0>COGPT</g:custom_label_0>
 <g:custom_label_1>Approx. 3 hours</g:custom_label_1>
-<g:custom_label_2>London Sightseeing Tours</g:custom_label_2>
-<g:activity_category>Tour</g:activity_category>
-<g:activity_sub_categories>London Sightseeing Tours</g:activity_sub_categories>
-</item>
-<item>
-<g:id>a5d81a87-e98c-4e53-9676-b44465a5b124</g:id>
-<g:title>Grand London Bike Tour</g:title>
-<g:description>Want to see all of London's must see sights and attractions? See London Eye, Big Ben, Buckingham Palace, Royal Park, and more on this grand bike tour.</g:description>
-<g:link>https://www.goldentours.com/london-sightseeing-tours/grand-london-bike-tour</g:link>
-<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/a5d81a87-e98c-4e53-9676-b44465a5b124.jpg</g:image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/a5d81a87-e98c-4e53-9676-b44465a5b124_2.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/a5d81a87-e98c-4e53-9676-b44465a5b124_3.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/a5d81a87-e98c-4e53-9676-b44465a5b124_4.jpg</g:additional_image_link>
-<g:availability>in stock</g:availability>
-<g:brand>Golden Tours</g:brand>
-<g:price>47.50 GBP</g:price>
-<g:product_type>London Sightseeing Tours</g:product_type>
-<g:custom_label_0>GBT</g:custom_label_0>
-<g:custom_label_1>Approx. 3.5 hours</g:custom_label_1>
 <g:custom_label_2>London Sightseeing Tours</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>London Sightseeing Tours</g:activity_sub_categories>
