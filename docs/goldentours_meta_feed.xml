@@ -630,12 +630,14 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>234.00 GBP</g:price>
+<g:sale_price>210.60 GBP</g:sale_price>
 <g:product_type>Christmas Day in London and the UK</g:product_type>
 <g:custom_label_0>1C</g:custom_label_0>
 <g:custom_label_1>Approx. 7 hours</g:custom_label_1>
 <g:custom_label_2>Christmas Day in London and the UK</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Christmas Day in London and the UK</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>c88af04c-ff08-42af-a393-69fb06a24f4b</g:id>
@@ -724,7 +726,7 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>128.00 GBP</g:price>
-<g:sale_price>115.20 GBP</g:sale_price>
+<g:sale_price>108.80 GBP</g:sale_price>
 <g:product_type>Christmas Eve in London</g:product_type>
 <g:custom_label_0>41</g:custom_label_0>
 <g:custom_label_1>Approx. 8 hours</g:custom_label_1>
@@ -745,12 +747,14 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>59.00 GBP</g:price>
+<g:sale_price>53.10 GBP</g:sale_price>
 <g:product_type>Christmas Eve in London</g:product_type>
 <g:custom_label_0>410</g:custom_label_0>
 <g:custom_label_1>Approx. 1 hour 45 minutes</g:custom_label_1>
 <g:custom_label_2>Christmas Eve in London</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Christmas Eve in London</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>ea24f2b3-ab29-4029-814b-278116f81b5f</g:id>
@@ -1341,11 +1345,13 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>329.00 GBP</g:price>
+<g:sale_price>279.65 GBP</g:sale_price>
 <g:product_type>Festive Period - Christmas 2026</g:product_type>
 <g:custom_label_0>NYED14</g:custom_label_0>
 <g:custom_label_2>Festive Period - Christmas 2026</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Festive Period - Christmas 2026</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>22a9befd-f08a-4dca-a934-a41162ae3665</g:id>
@@ -1359,11 +1365,13 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>329.00 GBP</g:price>
+<g:sale_price>279.65 GBP</g:sale_price>
 <g:product_type>Festive Period - Christmas 2026</g:product_type>
 <g:custom_label_0>NYED13</g:custom_label_0>
 <g:custom_label_2>Festive Period - Christmas 2026</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Festive Period - Christmas 2026</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>62d1cbff-6a4b-4c01-a5b7-18bf5de462fc</g:id>
@@ -4869,7 +4877,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/b1cc763d-2179-4c5b-9250-220160862a58_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>87.12 GBP</g:price>
+<g:price>90.00 GBP</g:price>
 <g:product_type>Out of London Multi-Day Tours</g:product_type>
 <g:custom_label_0>RBLE</g:custom_label_0>
 <g:custom_label_2>Out of London Multi-Day Tours</g:custom_label_2>
@@ -5075,11 +5083,13 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>369.55 GBP</g:price>
+<g:sale_price>314.12 GBP</g:sale_price>
 <g:product_type>New Year's Eve Cruises</g:product_type>
 <g:custom_label_0>NYED22</g:custom_label_0>
 <g:custom_label_2>New Year's Eve Cruises</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>New Year's Eve Cruises</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>01a0f25f-d412-7bed-9d44-ab804235a9ea</g:id>
@@ -5093,11 +5103,13 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>389.00 GBP</g:price>
+<g:sale_price>330.65 GBP</g:sale_price>
 <g:product_type>New Year's Eve Cruises</g:product_type>
 <g:custom_label_0>NYED8</g:custom_label_0>
 <g:custom_label_2>New Year's Eve Cruises</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>New Year's Eve Cruises</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>1ada654a-1c6d-487c-99d9-8fb3ee2d0b7b</g:id>
@@ -5179,11 +5191,13 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>299.00 GBP</g:price>
+<g:sale_price>269.10 GBP</g:sale_price>
 <g:product_type>New Year's Eve in London</g:product_type>
 <g:custom_label_0>NYED16</g:custom_label_0>
 <g:custom_label_2>New Year's Eve in London</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>New Year's Eve in London</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>3869a20a-53bb-4503-98cb-c686a04dd6b3</g:id>
@@ -5197,11 +5211,13 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>409.00 GBP</g:price>
+<g:sale_price>347.65 GBP</g:sale_price>
 <g:product_type>New Year's Eve in London</g:product_type>
 <g:custom_label_0>NYESR</g:custom_label_0>
 <g:custom_label_2>New Year's Eve in London</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>New Year's Eve in London</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>fe40b263-31a9-4460-a25c-52d9ec51f5d4</g:id>
@@ -5302,6 +5318,7 @@
 <g:description>Visit Blenheim Palace, the birthplace of Winston Churchill, and see the historic palace in Oxfordshire with our Blenheim Palace tickets.</g:description>
 <g:link>https://www.goldentours.com/out-of-london-attractions/blenheim-palace</g:link>
 <g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/2096e060-af37-4f63-88b6-838b6f8161ae.jpg</g:image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/2096e060-af37-4f63-88b6-838b6f8161ae_2.jpg</g:additional_image_link>
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/2096e060-af37-4f63-88b6-838b6f8161ae_3.jpg</g:additional_image_link>
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/2096e060-af37-4f63-88b6-838b6f8161ae_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
@@ -5910,11 +5927,13 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>1399.00 GBP</g:price>
+<g:sale_price>1189.15 GBP</g:sale_price>
 <g:product_type>Private Tours in London &amp; the UK</g:product_type>
 <g:custom_label_0>18PG</g:custom_label_0>
 <g:custom_label_2>Private Tours in London &amp; the UK</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Private Tours in London &amp; the UK</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>ea59f574-f45e-46b5-8dbb-eb3be9c404da</g:id>
@@ -6881,7 +6900,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/0f0bf2ba-cffe-4359-aef5-d73597deea77_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>94.32 GBP</g:price>
+<g:price>103.92 GBP</g:price>
 <g:product_type>Visit Scotland</g:product_type>
 <g:custom_label_0>LNGTH</g:custom_label_0>
 <g:custom_label_2>Visit Scotland</g:custom_label_2>
@@ -6955,8 +6974,8 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/b8771155-a8cf-4a26-9477-e99d90e18db1_3.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>81.00 GBP</g:price>
-<g:sale_price>55.00 GBP</g:sale_price>
+<g:price>83.00 GBP</g:price>
+<g:sale_price>57.00 GBP</g:sale_price>
 <g:product_type>Harry Potter London Tours</g:product_type>
 <g:custom_label_0>WBT</g:custom_label_0>
 <g:custom_label_2>Harry Potter London Tours</g:custom_label_2>
