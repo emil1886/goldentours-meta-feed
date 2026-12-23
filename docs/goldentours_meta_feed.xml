@@ -687,29 +687,10 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/76124874-820a-4bfc-ae0e-92ad9f3b1ffd_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>70.40 GBP</g:price>
+<g:price>64.00 GBP</g:price>
 <g:product_type>Christmas Day in London and the UK</g:product_type>
 <g:custom_label_0>21AC</g:custom_label_0>
 <g:custom_label_1>Approx. 3 hours</g:custom_label_1>
-<g:custom_label_2>Christmas Day in London and the UK</g:custom_label_2>
-<g:activity_category>Tour</g:activity_category>
-<g:activity_sub_categories>Christmas Day in London and the UK</g:activity_sub_categories>
-</item>
-<item>
-<g:id>3cfbd76a-4f7d-49fa-9caa-616981cd49a5</g:id>
-<g:title>Windsor, Oxford and Avebury with Traditional Christmas Lunch</g:title>
-<g:description>Windsor, Oxford and Avebury with Traditional Christmas Lunch</g:description>
-<g:link>https://www.goldentours.com/christmas-day-in-london/windsor-oxford-and-aveburys-stone-circle-with-traditional-christmas-lunch</g:link>
-<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/3cfbd76a-4f7d-49fa-9caa-616981cd49a5.jpg</g:image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/3cfbd76a-4f7d-49fa-9caa-616981cd49a5_2.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/3cfbd76a-4f7d-49fa-9caa-616981cd49a5_3.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/3cfbd76a-4f7d-49fa-9caa-616981cd49a5_4.jpg</g:additional_image_link>
-<g:availability>in stock</g:availability>
-<g:brand>Golden Tours</g:brand>
-<g:price>218.90 GBP</g:price>
-<g:product_type>Christmas Day in London and the UK</g:product_type>
-<g:custom_label_0>228C</g:custom_label_0>
-<g:custom_label_1>Approx. 10 hours</g:custom_label_1>
 <g:custom_label_2>Christmas Day in London and the UK</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Christmas Day in London and the UK</g:activity_sub_categories>
@@ -725,8 +706,8 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/d4500c15-4b50-4169-a582-25da35a7df7c_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>128.00 GBP</g:price>
-<g:sale_price>108.80 GBP</g:sale_price>
+<g:price>140.80 GBP</g:price>
+<g:sale_price>119.68 GBP</g:sale_price>
 <g:product_type>Christmas Eve in London</g:product_type>
 <g:custom_label_0>41</g:custom_label_0>
 <g:custom_label_1>Approx. 8 hours</g:custom_label_1>
@@ -1288,12 +1269,14 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>199.00 GBP</g:price>
+<g:sale_price>133.33 GBP</g:sale_price>
 <g:product_type>Festive Period - Christmas 2026</g:product_type>
 <g:custom_label_0>11C</g:custom_label_0>
 <g:custom_label_1>Approx. 9 hours</g:custom_label_1>
 <g:custom_label_2>Festive Period - Christmas 2026</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Festive Period - Christmas 2026</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>01a0ecf1-c389-7bf4-b85f-41619336f693</g:id>
@@ -1400,13 +1383,15 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/62d1cbff-6a4b-4c01-a5b7-18bf5de462fc_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>199.00 GBP</g:price>
+<g:price>218.90 GBP</g:price>
+<g:sale_price>146.66 GBP</g:sale_price>
 <g:product_type>Festive Period - Christmas 2026</g:product_type>
 <g:custom_label_0>7C</g:custom_label_0>
 <g:custom_label_1>Approx. 10 hours</g:custom_label_1>
 <g:custom_label_2>Festive Period - Christmas 2026</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Festive Period - Christmas 2026</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>01a16356-67fc-7fc5-b7a2-ada60123d40c</g:id>
@@ -2052,7 +2037,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/16d81f44-89a3-4c46-8efd-f47cc8fa87ad_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>8.00 GBP</g:price>
+<g:price>18.00 GBP</g:price>
 <g:product_type>Immersive Experiences in London &amp; the UK</g:product_type>
 <g:custom_label_0>ATO</g:custom_label_0>
 <g:custom_label_2>Immersive Experiences in London &amp; the UK</g:custom_label_2>
@@ -3473,7 +3458,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/2125b084-6341-47e7-9a15-c3e8c242b6ca_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>30.00 GBP</g:price>
+<g:price>40.00 GBP</g:price>
 <g:product_type>London &amp; UK Food Tours</g:product_type>
 <g:custom_label_0>GOGB</g:custom_label_0>
 <g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
@@ -5094,7 +5079,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/777eea01-c9a5-4d21-94b4-62898c5a1d6a_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>389.00 GBP</g:price>
+<g:price>329.00 GBP</g:price>
 <g:sale_price>279.65 GBP</g:sale_price>
 <g:product_type>New Year's Eve Cruises</g:product_type>
 <g:custom_label_0>NYED22</g:custom_label_0>
