@@ -281,7 +281,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/7d5f4341-2dfc-4f2c-bba1-5a723d378d37_2.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>155.00 GBP</g:price>
+<g:price>229.00 GBP</g:price>
 <g:product_type>Airport Transfers</g:product_type>
 <g:custom_label_0>LTN2</g:custom_label_0>
 <g:custom_label_2>Airport Transfers</g:custom_label_2>
@@ -298,7 +298,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/490b99c5-1914-48ab-a89d-c7b94df529b1_3.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>155.00 GBP</g:price>
+<g:price>229.00 GBP</g:price>
 <g:product_type>Airport Transfers</g:product_type>
 <g:custom_label_0>STN2</g:custom_label_0>
 <g:custom_label_2>Airport Transfers</g:custom_label_2>
@@ -316,7 +316,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/c2f85c6d-c38f-49ce-92be-69a9b90d6458_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>94.00 GBP</g:price>
+<g:price>139.00 GBP</g:price>
 <g:product_type>Airport Transfers</g:product_type>
 <g:custom_label_0>LCY2</g:custom_label_0>
 <g:custom_label_2>Airport Transfers</g:custom_label_2>
@@ -333,7 +333,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/73be26a9-935e-40c3-b02b-ca1acddd8a80_3.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>147.00 GBP</g:price>
+<g:price>218.00 GBP</g:price>
 <g:product_type>Airport Transfers</g:product_type>
 <g:custom_label_0>LGW1</g:custom_label_0>
 <g:custom_label_2>Airport Transfers</g:custom_label_2>
@@ -350,7 +350,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/7d53fa9d-3ae8-452f-a0e1-776087ddfc0b_3.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>107.00 GBP</g:price>
+<g:price>159.00 GBP</g:price>
 <g:product_type>Airport Transfers</g:product_type>
 <g:custom_label_0>LHR1</g:custom_label_0>
 <g:custom_label_2>Airport Transfers</g:custom_label_2>
@@ -367,7 +367,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/712fd19d-8821-47a9-8aae-908d89690c83_3.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>57.00 GBP</g:price>
+<g:price>84.00 GBP</g:price>
 <g:product_type>Airport Transfers</g:product_type>
 <g:custom_label_0>STA1</g:custom_label_0>
 <g:custom_label_2>Airport Transfers</g:custom_label_2>
@@ -793,18 +793,16 @@
 <g:activity_sub_categories>Christmas Lights Tours</g:activity_sub_categories>
 </item>
 <item>
-<g:id>01a0d22b-b029-7a57-bd2a-acaa465504e4</g:id>
-<g:title>Santa's Magical Express London Christmas Lights Bus Tour</g:title>
-<g:description>Enjoy a trip on a London bus tour to see the city's stunning Christmas lights, while getting to meet Santa and his Elf!</g:description>
-<g:link>https://www.goldentours.com/christmas-lights-tours/santas-christmas-lights-london-bus-tour</g:link>
-<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a0d22b-b029-7a57-bd2a-acaa465504e4.jpg</g:image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a0d22b-b029-7a57-bd2a-acaa465504e4_2.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a0d22b-b029-7a57-bd2a-acaa465504e4_3.jpg</g:additional_image_link>
+<g:id>christmas-lights-tours</g:id>
+<g:title>Best Christmas Lights in London - Best Bus to See London Christmas Lights</g:title>
+<g:description>Admire the Christmas splendour of London and soak in magical sights of the capital's best Christmas lights on our unmissable Christmas lights bus tours.</g:description>
+<g:link>https://www.goldentours.com/christmas-lights-tours</g:link>
+<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/christmas-lights-tours.jpg</g:image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>49.00 GBP</g:price>
+<g:price>36.00 GBP</g:price>
 <g:product_type>Christmas Lights Tours</g:product_type>
-<g:custom_label_0>208SE</g:custom_label_0>
+<g:custom_label_0>christmas-lights-tours</g:custom_label_0>
 <g:custom_label_2>Christmas Lights Tours</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Christmas Lights Tours</g:activity_sub_categories>
@@ -1268,15 +1266,13 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/ede64cb1-0939-4bc6-84b9-81ea3ae2d590_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>199.00 GBP</g:price>
-<g:sale_price>133.33 GBP</g:sale_price>
+<g:price>133.33 GBP</g:price>
 <g:product_type>Festive Period - Christmas 2026</g:product_type>
 <g:custom_label_0>11C</g:custom_label_0>
 <g:custom_label_1>Approx. 9 hours</g:custom_label_1>
 <g:custom_label_2>Festive Period - Christmas 2026</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Festive Period - Christmas 2026</g:activity_sub_categories>
-<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>01a0ecf1-c389-7bf4-b85f-41619336f693</g:id>
@@ -1384,7 +1380,7 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>218.90 GBP</g:price>
-<g:sale_price>146.66 GBP</g:sale_price>
+<g:sale_price>197.01 GBP</g:sale_price>
 <g:product_type>Festive Period - Christmas 2026</g:product_type>
 <g:custom_label_0>7C</g:custom_label_0>
 <g:custom_label_1>Approx. 10 hours</g:custom_label_1>
@@ -2114,24 +2110,6 @@
 <g:product_type>Immersive Experiences in London &amp; the UK</g:product_type>
 <g:custom_label_0>PHPK</g:custom_label_0>
 <g:custom_label_1>Approx. 4 hours</g:custom_label_1>
-<g:custom_label_2>Immersive Experiences in London &amp; the UK</g:custom_label_2>
-<g:activity_category>Other</g:activity_category>
-<g:activity_sub_categories>Immersive Experiences in London &amp; the UK</g:activity_sub_categories>
-</item>
-<item>
-<g:id>3627f681-dbbd-497b-8691-2764b855353e</g:id>
-<g:title>RHS Glow at Wisley</g:title>
-<g:description>Enjoy a stunning display of Christmas lights at the RHS Gardens located in Wisely! See the stunning RHS Glow display at Wisely!</g:description>
-<g:link>https://www.goldentours.com/immersive-experiences/rhs-glow-at-wisley</g:link>
-<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/3627f681-dbbd-497b-8691-2764b855353e.jpg</g:image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/3627f681-dbbd-497b-8691-2764b855353e_2.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/3627f681-dbbd-497b-8691-2764b855353e_3.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/3627f681-dbbd-497b-8691-2764b855353e_4.jpg</g:additional_image_link>
-<g:availability>in stock</g:availability>
-<g:brand>Golden Tours</g:brand>
-<g:price>26.25 GBP</g:price>
-<g:product_type>Immersive Experiences in London &amp; the UK</g:product_type>
-<g:custom_label_0>RHSGW</g:custom_label_0>
 <g:custom_label_2>Immersive Experiences in London &amp; the UK</g:custom_label_2>
 <g:activity_category>Other</g:activity_category>
 <g:activity_sub_categories>Immersive Experiences in London &amp; the UK</g:activity_sub_categories>
@@ -3362,7 +3340,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/99d9abd2-0baf-42e2-9924-2dd1cd7ea5ff_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>34.00 GBP</g:price>
+<g:price>42.00 GBP</g:price>
 <g:product_type>London by Night</g:product_type>
 <g:custom_label_0>208</g:custom_label_0>
 <g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
@@ -3587,7 +3565,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/d2134c7b-2d1e-4fad-84a5-3735cb35f737_3.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>27.00 GBP</g:price>
+<g:price>36.00 GBP</g:price>
 <g:product_type>London Hop-On Hop-Off Bus Tours</g:product_type>
 <g:custom_label_0>208CL</g:custom_label_0>
 <g:custom_label_1>Approx.75-90 minutes</g:custom_label_1>
@@ -5133,6 +5111,8 @@
 <g:link>https://www.goldentours.com/new-years-eve-cruises/new-years-eve-on-the-celestial-cruise</g:link>
 <g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/d142d99c-2f02-4460-af5c-ec3c5c0055d6.jpg</g:image_link>
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/d142d99c-2f02-4460-af5c-ec3c5c0055d6_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/d142d99c-2f02-4460-af5c-ec3c5c0055d6_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/d142d99c-2f02-4460-af5c-ec3c5c0055d6_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>449.00 GBP</g:price>
@@ -6926,17 +6906,17 @@
 <g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
-<g:id>b8be0e53-3415-48e7-becb-d9c7768efcf9</g:id>
+<g:id>WBS</g:id>
 <g:title>Warner Bros. Studio Tour London and Private Return Transport</g:title>
 <g:description>Book all inclusive Warner Bros Harry Potter studio tour London - the making of Harry Potter with private return transportation to studio.</g:description>
 <g:link>https://www.goldentours.com/warner-bros-harry-potter-studio-tour-london/warner-bros-studio-tour-london-with-private-return-transportation-saloon-vehicle</g:link>
-<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/b8be0e53-3415-48e7-becb-d9c7768efcf9.jpg</g:image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/b8be0e53-3415-48e7-becb-d9c7768efcf9_2.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/b8be0e53-3415-48e7-becb-d9c7768efcf9_3.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/b8be0e53-3415-48e7-becb-d9c7768efcf9_4.jpg</g:additional_image_link>
+<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/WBS.jpg</g:image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/WBS_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/WBS_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/WBS_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>315.00 GBP</g:price>
+<g:price>0.00 GBP</g:price>
 <g:product_type>Harry Potter London Tours</g:product_type>
 <g:custom_label_0>WBS</g:custom_label_0>
 <g:custom_label_1>Approx. 6.5 hours</g:custom_label_1>
