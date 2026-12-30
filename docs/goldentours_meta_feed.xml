@@ -638,6 +638,26 @@
 <g:activity_sub_categories>Buckingham Palace Tour and Tickets</g:activity_sub_categories>
 </item>
 <item>
+<g:id>4bf63cc4-f52c-4349-b0ae-cfee8e80bd2c</g:id>
+<g:title>London Tour, Buckingham Palace and Changing of the Guard.</g:title>
+<g:description>Enjoy a London Bus Tour and see the changing of the guard at Buckingham Palace, along with tickets to go inside.</g:description>
+<g:link>https://www.goldentours.com/buckingham-palace/royal-london-tour-with-visit-inside-buckingham-palace-and-changing-of-the-guard</g:link>
+<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/4bf63cc4-f52c-4349-b0ae-cfee8e80bd2c.jpg</g:image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/4bf63cc4-f52c-4349-b0ae-cfee8e80bd2c_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/4bf63cc4-f52c-4349-b0ae-cfee8e80bd2c_3.jpg</g:additional_image_link>
+<g:availability>in stock</g:availability>
+<g:brand>Golden Tours</g:brand>
+<g:price>105.00 GBP</g:price>
+<g:sale_price>89.25 GBP</g:sale_price>
+<g:product_type>Buckingham Palace Tour and Tickets</g:product_type>
+<g:custom_label_0>105</g:custom_label_0>
+<g:custom_label_1>Approx. 4-5 hours</g:custom_label_1>
+<g:custom_label_2>Buckingham Palace Tour and Tickets</g:custom_label_2>
+<g:activity_category>Tour</g:activity_category>
+<g:activity_sub_categories>Buckingham Palace Tour and Tickets</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
+</item>
+<item>
 <g:id>1C</g:id>
 <g:title>Christmas Cruise - Lunch on the Thames and Guided City Tour</g:title>
 <g:description>Spending Christmas day in London? Enjoy a traditional Christmas lunch while cruising the Thames, including a guided tour of the city. Book now!</g:description>
@@ -1301,11 +1321,13 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>369.00 GBP</g:price>
+<g:sale_price>332.10 GBP</g:sale_price>
 <g:product_type>Festive Period - Christmas 2026</g:product_type>
 <g:custom_label_0>NYEAV</g:custom_label_0>
 <g:custom_label_2>Festive Period - Christmas 2026</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Festive Period - Christmas 2026</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>3f8e27e5-62f0-4637-8904-91c1630fc43b</g:id>
@@ -1362,24 +1384,6 @@
 <g:product_type>Festive Period - Christmas 2026</g:product_type>
 <g:custom_label_0>7C</g:custom_label_0>
 <g:custom_label_1>Approx. 10 hours</g:custom_label_1>
-<g:custom_label_2>Festive Period - Christmas 2026</g:custom_label_2>
-<g:activity_category>Tour</g:activity_category>
-<g:activity_sub_categories>Festive Period - Christmas 2026</g:activity_sub_categories>
-</item>
-<item>
-<g:id>01a16356-67fc-7fc5-b7a2-ada60123d40c</g:id>
-<g:title>Santa’s Voice Message</g:title>
-<g:description>Create a personalised message from Santa in just under 30 seconds! Includes mention of your child's name, Christmas wishes, and more!</g:description>
-<g:link>https://www.goldentours.com/festive-period-christmas/santas-voice-message</g:link>
-<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a16356-67fc-7fc5-b7a2-ada60123d40c.jpg</g:image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a16356-67fc-7fc5-b7a2-ada60123d40c_2.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a16356-67fc-7fc5-b7a2-ada60123d40c_3.jpg</g:additional_image_link>
-<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/01a16356-67fc-7fc5-b7a2-ada60123d40c_4.jpg</g:additional_image_link>
-<g:availability>in stock</g:availability>
-<g:brand>Golden Tours</g:brand>
-<g:price>4.99 GBP</g:price>
-<g:product_type>Festive Period - Christmas 2026</g:product_type>
-<g:custom_label_0>SVM</g:custom_label_0>
 <g:custom_label_2>Festive Period - Christmas 2026</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Festive Period - Christmas 2026</g:activity_sub_categories>
@@ -3413,7 +3417,7 @@
 <g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/2125b084-6341-47e7-9a15-c3e8c242b6ca_4.jpg</g:additional_image_link>
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
-<g:price>30.00 GBP</g:price>
+<g:price>40.00 GBP</g:price>
 <g:product_type>London &amp; UK Food Tours</g:product_type>
 <g:custom_label_0>GOGB</g:custom_label_0>
 <g:custom_label_1>Approx. 90 minutes</g:custom_label_1>
@@ -5055,13 +5059,49 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>329.00 GBP</g:price>
-<g:sale_price>296.10 GBP</g:sale_price>
+<g:sale_price>279.65 GBP</g:sale_price>
 <g:product_type>New Year's Eve Cruises</g:product_type>
 <g:custom_label_0>NYED8</g:custom_label_0>
 <g:custom_label_2>New Year's Eve Cruises</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>New Year's Eve Cruises</g:activity_sub_categories>
 <g:custom_label_3>On Sale</g:custom_label_3>
+</item>
+<item>
+<g:id>e4fcee6a-29ee-432f-aa05-2b3fa79508c3</g:id>
+<g:title>New Year’s Eve Galaxy Cruise with City Cruises</g:title>
+<g:description>Don your sparkliest outfit and head to the River Thames for a New Year's Eve like no other. Expect nibbles, drinks, music, dancing and spectacular views of the London Fireworks.</g:description>
+<g:link>https://www.goldentours.com/new-years-eve-cruises/new-years-eve-galaxy-cruise</g:link>
+<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/e4fcee6a-29ee-432f-aa05-2b3fa79508c3.jpg</g:image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/e4fcee6a-29ee-432f-aa05-2b3fa79508c3_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/e4fcee6a-29ee-432f-aa05-2b3fa79508c3_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/e4fcee6a-29ee-432f-aa05-2b3fa79508c3_4.jpg</g:additional_image_link>
+<g:availability>in stock</g:availability>
+<g:brand>Golden Tours</g:brand>
+<g:price>439.00 GBP</g:price>
+<g:product_type>New Year's Eve Cruises</g:product_type>
+<g:custom_label_0>NYE3</g:custom_label_0>
+<g:custom_label_2>New Year's Eve Cruises</g:custom_label_2>
+<g:activity_category>Tour</g:activity_category>
+<g:activity_sub_categories>New Year's Eve Cruises</g:activity_sub_categories>
+</item>
+<item>
+<g:id>d142d99c-2f02-4460-af5c-ec3c5c0055d6</g:id>
+<g:title>NYE on the Celestial River Thames Cruise</g:title>
+<g:description>Enjoy New Year’s Eve cruising the River Thames with beautiful views of the New Year's Eve fireworks with this wonderful, celebratory package.</g:description>
+<g:link>https://www.goldentours.com/new-years-eve-cruises/new-years-eve-on-the-celestial-cruise</g:link>
+<g:image_link>https://emil1886.github.io/goldentours-meta-feed/images/d142d99c-2f02-4460-af5c-ec3c5c0055d6.jpg</g:image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/d142d99c-2f02-4460-af5c-ec3c5c0055d6_2.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/d142d99c-2f02-4460-af5c-ec3c5c0055d6_3.jpg</g:additional_image_link>
+<g:additional_image_link>https://emil1886.github.io/goldentours-meta-feed/images/d142d99c-2f02-4460-af5c-ec3c5c0055d6_4.jpg</g:additional_image_link>
+<g:availability>in stock</g:availability>
+<g:brand>Golden Tours</g:brand>
+<g:price>449.00 GBP</g:price>
+<g:product_type>New Year's Eve Cruises</g:product_type>
+<g:custom_label_0>NYECC</g:custom_label_0>
+<g:custom_label_2>New Year's Eve Cruises</g:custom_label_2>
+<g:activity_category>Tour</g:activity_category>
+<g:activity_sub_categories>New Year's Eve Cruises</g:activity_sub_categories>
 </item>
 <item>
 <g:id>3869a20a-53bb-4503-98cb-c686a04dd6b3</g:id>
@@ -5075,7 +5115,7 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>409.00 GBP</g:price>
-<g:sale_price>347.65 GBP</g:sale_price>
+<g:sale_price>306.75 GBP</g:sale_price>
 <g:product_type>New Year's Eve in London</g:product_type>
 <g:custom_label_0>NYESR</g:custom_label_0>
 <g:custom_label_2>New Year's Eve in London</g:custom_label_2>
@@ -5095,11 +5135,13 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>369.00 GBP</g:price>
+<g:sale_price>332.10 GBP</g:sale_price>
 <g:product_type>New Year's Eve in London</g:product_type>
 <g:custom_label_0>NYELR</g:custom_label_0>
 <g:custom_label_2>New Year's Eve in London</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>New Year's Eve in London</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>cd6bc2a8-a6b2-468a-b326-501a451ba4a9</g:id>
@@ -6860,12 +6902,14 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>315.00 GBP</g:price>
+<g:sale_price>283.50 GBP</g:sale_price>
 <g:product_type>Harry Potter London Tours</g:product_type>
 <g:custom_label_0>WBS</g:custom_label_0>
 <g:custom_label_1>Approx. 6.5 hours</g:custom_label_1>
 <g:custom_label_2>Harry Potter London Tours</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Harry Potter London Tours</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>24935d01-fb82-4d4d-94e4-377670c4435d</g:id>
@@ -6897,12 +6941,14 @@
 <g:availability>in stock</g:availability>
 <g:brand>Golden Tours</g:brand>
 <g:price>149.50 GBP</g:price>
+<g:sale_price>134.55 GBP</g:sale_price>
 <g:product_type>Harry Potter London Tours</g:product_type>
 <g:custom_label_0>WBVIP</g:custom_label_0>
 <g:custom_label_1>Approx. 6 hours in the Studio</g:custom_label_1>
 <g:custom_label_2>Harry Potter London Tours</g:custom_label_2>
 <g:activity_category>Tour</g:activity_category>
 <g:activity_sub_categories>Harry Potter London Tours</g:activity_sub_categories>
+<g:custom_label_3>On Sale</g:custom_label_3>
 </item>
 <item>
 <g:id>bf291545-9f36-4dd0-91b1-66b4898926cd</g:id>
